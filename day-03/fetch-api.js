@@ -62,7 +62,7 @@ async function getUser() {
             City : user.address.city,
             CompanyName : user.company.name
         }))
-        .filter(user=>user.address.city==="Gwenborough");
+        .filter(user=>user.City==="Gwenborough");
         console.log("Exercise 4 PROCESSED USERS\n",processedUsers)
         
     }
@@ -93,7 +93,7 @@ async function getPosts(){
     try{
         const postResponse = await fetch("https://jsonplaceholder.typicode.com/posts");
         if(postResponse.ok===false)
-            throw new Error(`HTTP error : ${userResponse.status}`);
+            throw new Error(`HTTP error : ${postResponse.status}`);
         const posts = await postResponse.json();
         console.log("Total number of posts : ",posts.length);
         
