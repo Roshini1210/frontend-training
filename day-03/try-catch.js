@@ -10,21 +10,21 @@ Requirements:
 - Print the error message if an error occurs.
 - Print "Program completed" after the try/catch.
 */
-function divi(a,b){
+function divide(a,b){
     if(b===0)
-        throw new Error("Division by zero is not possible!");
+        throw new Error("Cannot divide by zero!");
     else{
-        console.log("Quotient : ",a/b);
+       return a/b;
     }
 }
 try{
-    divi(10,2);
-    divi(10,0);
+    console.log("Quotient : ",divide(10,2));
+    console.log("Quotient : ",divide(10,0));
 }
 catch(err){
     console.log("Error occured : ",err.message);
 }
-console.log("Program continues/end");
+console.log("Program completed");
 
 /*
 Exercise 2 — Promise Failure Handling
@@ -57,7 +57,7 @@ async function displayUser(){
         await fetchUser();
     }
     catch(mes){
-        console.log("Eroor : ",mes.message);
+        console.log("Error : ",mes.message);
     }
     finally{
         console.log("User request completed");
@@ -82,11 +82,11 @@ Now add error handling:
 Test both valid and invalid product prices.
 */
 
-async function getProduct(){
+async function getProduct(price=50000){
     return new Promise((resolve,reject)=>{
         setTimeout(()=>{
-            resolve({name : "Laptop", price : 0});
-        },3000)
+            resolve({name : "Laptop", price : price});
+        },2000)
     })
 }
 
@@ -94,13 +94,13 @@ async function getDiscount(){
     return new Promise((resolve,reject)=>{
         setTimeout(()=>{
             resolve(10);
-        },4000)
+        },1000)
     })
 }
 
-async function calculateOrder(){
+async function calculateOrder(price){
     try{
-        const product = await getProduct();
+        const product = await getProduct(price);
         const discount = await getDiscount();
         if(product.price<=0)
             throw new Error("Invalid product price");
@@ -118,4 +118,5 @@ async function calculateOrder(){
 
 }
 
-calculateOrder();
+calculateOrder(0);
+calculateOrder(70000);
