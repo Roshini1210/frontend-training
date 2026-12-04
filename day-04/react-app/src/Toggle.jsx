@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import  { useState } from 'react'
 
 function Toggle() {
 
@@ -14,7 +14,7 @@ function Toggle() {
             {isVisible?"Hide" : "Show"}
         </button>
         {
-            isVisible ? "Hi everyone, My name is Roshini M. I wanted to show up everyday, without wasting my potential and interest in computer science" : ""
+            isVisible && <p>Hi everyone, My name is Roshini M. I wanted to show up everyday, without wasting my potential and interest in computer science</p>
         }
     </div>
   )

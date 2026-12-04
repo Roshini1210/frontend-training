@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import  { useState } from 'react'
 
 function Counter() {
 
@@ -24,8 +24,8 @@ function Counter() {
     <div>
         <h1>Count : {count}</h1>
         <h2>{mes}</h2>
-        <button onClick={inc}>Incrememnt</button>
-        <button onClick={dec}>Deccrememnt</button>
+        <button onClick={inc}>Increment</button>
+        <button onClick={dec}>Deccrement</button>
         <button onClick={reset}>Reset</button>
     </div>
   )
