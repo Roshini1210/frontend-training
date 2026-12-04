@@ -7,17 +7,17 @@ function Counter() {
 
     function inc(){
         setCount(count+1);
-        setMes("The count is incremented")
+        setMes("The count has been incremented")
     }
 
     function dec(){
         setCount(count-1);
-        setMes("The count is decremented")
+        setMes("The count has been decremented")
     }
 
     function reset(){
         setCount(0);
-        setMes("The count is resetted")
+        setMes("The count has been reset")
     }
 
   return (
