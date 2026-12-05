@@ -1,13 +1,13 @@
 
 import Counter from "./Counter";
+import Registration from "./Registration";
 import Toggle from "./Toggle";
 
 
 function App() {
   return (
     <div>
-      <Counter/>
-      <Toggle/>
+      <Registration/>
     </div>
   )
 }
