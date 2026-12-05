@@ -4,60 +4,84 @@ import { useState } from "react";
 
 function Registration() {
 
-  const [student, setStudent] = useState(
-    {
+  const emptyStudent = {
       name: "",
       email: "",
       department: "",
-      yearOfStudy: 0
+      yearOfStudy: ""
     }
-  )
+  const [newStudent, setNewStudent] = useState(emptyStudent)
+
+  const [students, setStudents] = useState([])
+
 
   function handleChange(e) {
-    setStudent(
+    setNewStudent(
       {
-        ...student,
+        ...newStudent,
         [e.target.name]: e.target.value
       }
     )
   }
 
-  function handleSumbit(e) {
+  function handleSubmit(e) {
     e.preventDefault();
+    setStudents(prevStudents =>
+      [...prevStudents, newStudent]
+    )
+    setNewStudent(emptyStudent)
     console.log("Form submitted!");
   }
 
   return (
     <>
-      <form onSubmit={handleSumbit}>
+      <form onSubmit={handleSubmit}>
+        <label htmlFor="name">Name : </label>
         <input type="text"
-          label="name"
+          id = "name"
           name="name"
-          value={student.name}
+          value={newStudent.name}
           onChange={handleChange} />
+        <br />
+
+        <label htmlFor="email">Email : </label>
         <input type="email"
-          label="email"
+          id = "email"
           name="email"
-          value={student.email}
+          value={newStudent.email}
           onChange={handleChange} />
+        <br />
+
+        <label htmlFor="department">Department : </label>
         <input type="text"
-          label="dept"
+          id = "department"
           name="department"
-          value={student.department}
+          value={newStudent.department}
           onChange={handleChange} />
+        <br />
+
+        <label htmlFor="yearOfStudy">Year of Study</label>
         <input type="number"
-          label="year of study"
+          id = "yearOfStudy"
           name="yearOfStudy"
-          value={student.yearOfStudy}
+          value={newStudent.yearOfStudy}
           onChange={handleChange} />
-          
-        <button type = "submit" onClick={(e)=>handleSubmit(e)}>Register</button>
+
+        <button type="submit" >Register</button>
       </form>
 
-      <h1>Name : {student.name}</h1>
-      <h2>Email : {student.email}</h2>
-      <h2>Department : {student.department}</h2>
-      <h2>Year Of Study : {student.yearOfStudy}</h2>
+      
+        {students.map((stud,index)=>
+         (
+          <div key = {index}>
+            <h1>Name : {stud.name}</h1>
+            <h2>Email : {stud.email}</h2>
+            <h2>Department : {stud.department}</h2>
+            <h2>Year Of Study : {stud.yearOfStudy}</h2>
+         </div>
+         ))
+      }
+
     </>
   )
 
