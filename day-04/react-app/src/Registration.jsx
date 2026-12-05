@@ -20,11 +20,16 @@ function Registration() {
         )
     }
 
+    function handleSubmit(e){
+      e.preventDefault();
+      console.log("Form submitted!")
+    }
+
     
 
   return (
     <div>
-        <form >
+        <form onSubmit={handleSubmit}>
             <input 
             label="name"
             type="text"
@@ -45,6 +50,7 @@ function Registration() {
                     value = {value.department}
                     onChange = {handleChange} 
               />
+              <button type = "submit" onClick={handleSubmit}>Register</button>
         </form>
         <h2>Name : {value.name}</h2>
         <h2>Email : {value.email}</h2>
