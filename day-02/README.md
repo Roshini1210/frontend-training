@@ -17,6 +17,18 @@
 
 # Session 01 – Destructuring
 
+**In this session**
+- [1. What is Destructuring?](#1-what-is-destructuring)
+- [2. Object Destructuring](#2-object-destructuring)
+- [3. Renaming Variables](#3-renaming-variables)
+- [4. Default Values](#4-default-values)
+- [5. Array Destructuring](#5-array-destructuring)
+- [6. Skipping Elements](#6-skipping-elements)
+- [7. Rest with Destructuring](#7-rest-with-destructuring)
+- [8. Nested Object Destructuring](#8-nested-object-destructuring)
+- [9. React Props Destructuring](#9-react-props-destructuring)
+
+
 ## 1. What is Destructuring?
 
 Destructuring extracts values from arrays or properties from objects into variables.
@@ -134,6 +146,19 @@ Instead of accessing `props.name` and `props.mark`, we extract them directly fro
 ---
 
 # Session 02 – Spread & Rest
+
+**In this session**
+- [1. Spread Operator](#1-spread-operator)
+- [2. Array Copy](#2-array-copy)
+- [3. Array Merge](#3-array-merge)
+- [4. Object Copy and Update](#4-object-copy-and-update)
+- [5. Property Overwriting](#5-property-overwriting)
+- [6. Shallow Copy](#6-shallow-copy)
+- [7. Rest in Destructuring](#7-rest-in-destructuring)
+- [8. Rest Parameters](#8-rest-parameters)
+- [9. Spread vs Rest](#9-spread-vs-rest)
+- [10. Common Applications](#10-common-applications)
+
 
 ## 1. Spread Operator
 
@@ -253,6 +278,17 @@ console.log(calculateTotal(100, 200, 300)); // 600
 
 # Session 03 – Functions
 
+**In this session**
+- [1. What is a Function?](#1-what-is-a-function)
+- [2. Function Declaration](#2-function-declaration)
+- [3. Function Expression](#3-function-expression)
+- [4. Arrow Function](#4-arrow-function)
+- [5. Parameters vs Arguments](#5-parameters-vs-arguments)
+- [6. Return vs console.log()](#6-return-vs-consolelog)
+- [7. Default Parameters](#7-default-parameters)
+- [8. Best Practices](#8-best-practices)
+
+
 ## 1. What is a Function?
 
 A function is a reusable block of code that performs a specific task.
@@ -335,6 +371,32 @@ console.log(greet()); // Hello Guest
 ---
 
 # Session 04 – Callbacks, Array Mutation & References
+
+**In this session**
+- [1. Callbacks](#1-callbacks)
+  - [Passing vs Calling a Function](#passing-vs-calling-a-function)
+  - [Array Methods Use Callbacks](#array-methods-use-callbacks)
+- [2. Practical Implementation](#2-practical-implementation)
+  - [Calculator](#calculator)
+  - [Student Filtering](#student-filtering)
+  - [Executing a Callback](#executing-a-callback)
+- [3. Array Mutation vs Reassignment](#3-array-mutation-vs-reassignment)
+  - [Mutation](#mutation)
+  - [Non-Mutating Methods](#non-mutating-methods)
+  - [Does `const` Prevent Modification?](#does-const-prevent-modification)
+- [4. JavaScript References Inside Functions](#4-javascript-references-inside-functions)
+  - [Mutation vs Reassignment](#mutation-vs-reassignment)
+- [5. Removing Elements from the Original Array](#5-removing-elements-from-the-original-array)
+  - [Using `splice()`](#using-splice)
+  - [Using `filter()`](#using-filter)
+  - [Method Comparison](#method-comparison)
+- [6. Doubts & Clarifications](#6-doubts-clarifications)
+  - [Q1. How is this different from C++ references?](#q1-how-is-this-different-from-c-references)
+  - [Q2. Why doesn't reassigning the parameter affect the original?](#q2-why-doesnt-reassigning-the-parameter-affect-the-original)
+  - [Q3. Why doesn't `filter()` modify the original?](#q3-why-doesnt-filter-modify-the-original)
+  - [Q4. Does `const` make arrays immutable?](#q4-does-const-make-arrays-immutable)
+- [7. Quick Revision](#7-quick-revision)
+
 
 ## 1. Callbacks
 
@@ -581,6 +643,21 @@ No. It prevents reassignment of the variable, not changes to array contents.
 
 # Session 05 – Closures in JavaScript
 
+**In this session**
+- [1. Lexical Scope](#1-lexical-scope)
+- [2. What Is a Closure?](#2-what-is-a-closure)
+  - [Execution Flow](#execution-flow)
+- [3. Closures with Counters](#3-closures-with-counters)
+- [4. Closures for Private Variables](#4-closures-for-private-variables)
+- [5. Important Concepts](#5-important-concepts)
+- [6. Doubts & Clarifications](#6-doubts-clarifications)
+  - [Q1. Where are closure variables created?](#q1-where-are-closure-variables-created)
+  - [Q2. Why do variables survive after the outer function finishes?](#q2-why-do-variables-survive-after-the-outer-function-finishes)
+  - [Q3. Why are separate counters independent?](#q3-why-are-separate-counters-independent)
+  - [Q4. Does the outer function remain alive?](#q4-does-the-outer-function-remain-alive)
+- [7. Quick Revision](#7-quick-revision)
+
+
 ## 1. Lexical Scope
 
 Scope determines where variables can be accessed.
@@ -745,6 +822,19 @@ The closure retains access to the required lexical environment; the outer functi
 ---
 
 # Session 06 – Shopping Cart
+
+**In this session**
+- [1. Complete Implementation](#1-complete-implementation)
+- [2. Key Concepts – 3 Points Each](#2-key-concepts-3-points-each)
+  - [1. `addProduct()`](#1-addproduct)
+  - [2. `removeProduct()`](#2-removeproduct)
+  - [3. `updateQuantity()`](#3-updatequantity)
+  - [4. `calculateSubTotal()`](#4-calculatesubtotal)
+  - [5. `applyDiscount()`](#5-applydiscount)
+  - [6. `calculateFinalAmount()`](#6-calculatefinalamount)
+  - [7. `getSummary()`](#7-getsummary)
+- [3. Important Learning](#3-important-learning)
+
 
 ## 1. Complete Implementation
 
