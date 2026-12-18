@@ -15,6 +15,34 @@
 
 # Session 01 – Components, JSX & Composition
 
+**In this session**
+- [1. Introduction to React](#1-introduction-to-react)
+  - [What is a Component?](#what-is-a-component)
+- [2. What is JSX?](#2-what-is-jsx)
+- [3. JSX Rules](#3-jsx-rules)
+  - [Rule 1: Return a Single Root Element](#rule-1-return-a-single-root-element)
+  - [Rule 2: Close Every Tag](#rule-2-close-every-tag)
+  - [Rule 3: Use `className` Instead of `class`](#rule-3-use-classname-instead-of-class)
+  - [Rule 4: Use camelCase for Certain JSX Attributes](#rule-4-use-camelcase-for-certain-jsx-attributes)
+- [4. JavaScript Expressions Inside JSX](#4-javascript-expressions-inside-jsx)
+  - [Example](#example)
+  - [Conditional Expressions](#conditional-expressions)
+- [5. React Fragments](#5-react-fragments)
+- [6. Component Composition](#6-component-composition)
+  - [Header.jsx](#headerjsx)
+  - [MainContent.jsx](#maincontentjsx)
+  - [Footer.jsx](#footerjsx)
+  - [App.jsx](#appjsx)
+  - [Execution Flow](#execution-flow)
+- [7. Component Reusability](#7-component-reusability)
+  - [StudentCard.jsx](#studentcardjsx)
+  - [App.jsx](#appjsx)
+- [8. React Project Structure](#8-react-project-structure)
+  - [Running the React Application](#running-the-react-application)
+- [9. Important Concepts – Quick Revision](#9-important-concepts-quick-revision)
+  - [Practical Work Completed](#practical-work-completed)
+
+
 ## 1. Introduction to React
 
 React is a JavaScript library used for building user interfaces.
@@ -344,6 +372,31 @@ Vite supports HMR (Hot Module Replacement), which updates the application when w
 
 # Session 02 – Props and Dynamic Data Rendering
 
+**In this session**
+- [1. Why Do We Need Props?](#1-why-do-we-need-props)
+- [2. What Are Props?](#2-what-are-props)
+  - [Example](#example)
+  - [Parent Component](#parent-component)
+- [3. How Props Are Passed and Received](#3-how-props-are-passed-and-received)
+  - [Parent Component](#parent-component)
+  - [Child Component](#child-component)
+- [4. Props Destructuring](#4-props-destructuring)
+- [5. Passing Different Types of Data](#5-passing-different-types-of-data)
+  - [Strings](#strings)
+  - [Numbers](#numbers)
+  - [Arrays](#arrays)
+  - [Objects](#objects)
+  - [Functions](#functions)
+- [6. Rendering Arrays Using `map()`](#6-rendering-arrays-using-map)
+  - [Example](#example)
+  - [Parent Component](#parent-component)
+  - [Execution Flow](#execution-flow)
+  - [Why Do We Need `key`?](#why-do-we-need-key)
+- [7. Props Are Read-Only](#7-props-are-read-only)
+- [8. Props vs State](#8-props-vs-state)
+  - [Practical Work Completed](#practical-work-completed)
+
+
 ## 1. Why Do We Need Props?
 
 Consider a `StudentCard` component that displays a student's name and department.
@@ -572,6 +625,27 @@ State will be covered in the upcoming session.
 ---
 
 # Session 03 – React State and useState
+
+**In this session**
+- [1. Why Do We Need State?](#1-why-do-we-need-state)
+- [2. What is React State?](#2-what-is-react-state)
+- [3. The `useState()` Hook](#3-the-usestate-hook)
+  - [Syntax](#syntax)
+  - [Example](#example)
+- [4. State Update and Re-rendering](#4-state-update-and-re-rendering)
+- [5. State vs Normal Variables](#5-state-vs-normal-variables)
+- [6. Handling Events with State](#6-handling-events-with-state)
+  - [Example](#example)
+- [7. Functional State Updates](#7-functional-state-updates)
+- [8. Toggle Functionality](#8-toggle-functionality)
+  - [Example](#example)
+  - [Understanding the Toggle](#understanding-the-toggle)
+  - [Conditional Rendering Using Ternary](#conditional-rendering-using-ternary)
+  - [Conditional Rendering Using Logical AND](#conditional-rendering-using-logical-and)
+  - [Ternary vs Logical AND](#ternary-vs-logical-and)
+- [9. Important Rules of `useState`](#9-important-rules-of-usestate)
+  - [Practical Exercises Completed](#practical-exercises-completed)
+
 
 ## 1. Why Do We Need State?
 
@@ -806,6 +880,37 @@ Other important rules:
 ---
 
 # Session 04 – Handling Forms and User Input
+
+**In this session**
+- [1. HTML Forms in React](#1-html-forms-in-react)
+  - [Common HTML Form Elements](#common-html-form-elements)
+  - [Example](#example)
+- [2. Handling Input Changes – `onChange`](#2-handling-input-changes-onchange)
+  - [Understanding the Event Object](#understanding-the-event-object)
+- [3. Controlled Components](#3-controlled-components)
+  - [Example](#example)
+  - [Execution Flow](#execution-flow)
+- [4. Handling Multiple Input Fields](#4-handling-multiple-input-fields)
+  - [Approach 1: Separate State Variables](#approach-1-separate-state-variables)
+  - [Approach 2: Single State Object](#approach-2-single-state-object)
+  - [Understanding the Syntax](#understanding-the-syntax)
+- [5. Submitting Forms – `onSubmit`](#5-submitting-forms-onsubmit)
+  - [Understanding `preventDefault()`](#understanding-preventdefault)
+- [6. Controlled vs Uncontrolled Inputs](#6-controlled-vs-uncontrolled-inputs)
+  - [Controlled Input](#controlled-input)
+  - [Uncontrolled Input](#uncontrolled-input)
+- [7. Rendering Lists Using `map()`](#7-rendering-lists-using-map)
+  - [Arrow Function Return Behavior](#arrow-function-return-behavior)
+- [8. Array Methods – `map()`, `filter()`, `reduce()`](#8-array-methods-map-filter-reduce)
+  - [Example – Removing a Student](#example-removing-a-student)
+- [9. Complete Student Registration Form – Practical Implementation](#9-complete-student-registration-form-practical-implementation)
+  - [State Initialization](#state-initialization)
+  - [Handling Input Changes](#handling-input-changes)
+  - [Handling Form Submission](#handling-form-submission)
+  - [Displaying All Registered Students](#displaying-all-registered-students)
+  - [Execution Flow](#execution-flow)
+  - [Practical Work Completed](#practical-work-completed)
+
 
 ## 1. HTML Forms in React
 
