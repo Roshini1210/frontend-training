@@ -1,1 +1,0 @@
-console.log("THis is a sample text");
