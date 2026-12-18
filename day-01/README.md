@@ -14,6 +14,13 @@
 
 # Session 01 – Array Fundamentals
 
+**In this session**
+- [1. What is an Array?](#1-what-is-an-array)
+- [2. Mutating Array Methods](#2-mutating-array-methods)
+- [3. Non-Mutating Array Method – `slice()`](#3-non-mutating-array-method-slice)
+- [4. Sorting Numbers](#4-sorting-numbers)
+
+
 ## 1. What is an Array?
 
 An array stores multiple values in a single variable.
@@ -80,6 +87,14 @@ numbers.sort((a, b) => b - a);
 ---
 
 # Session 02 – Map, Filter & Reduce
+
+**In this session**
+- [1. `map()`](#1-map)
+- [2. `filter()`](#2-filter)
+- [3. `reduce()`](#3-reduce)
+- [4. Chaining Array Methods](#4-chaining-array-methods)
+- [5. Choosing the Right Method](#5-choosing-the-right-method)
+
 
 ## 1. `map()`
 
@@ -175,6 +190,16 @@ console.log(result); // [40, 60, 80]
 ---
 
 # Session 03 – Product Data Processing
+
+**In this session**
+- [1. Working with an Array of Objects](#1-working-with-an-array-of-objects)
+- [2. Filtering Products](#2-filtering-products)
+- [3. Transforming Product Data](#3-transforming-product-data)
+- [4. Calculating Total Price](#4-calculating-total-price)
+- [5. Calculating Average](#5-calculating-average)
+- [6. Finding Maximum or Minimum](#6-finding-maximum-or-minimum)
+- [7. Common Mistakes](#7-common-mistakes)
+
 
 ## 1. Working with an Array of Objects
 
