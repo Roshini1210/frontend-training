@@ -17,6 +17,18 @@
 
 # Session 01 – Synchronous vs Asynchronous Execution
 
+**In this session**
+- [1. Synchronous Execution](#1-synchronous-execution)
+- [2. Asynchronous Execution](#2-asynchronous-execution)
+- [3. `setTimeout()`](#3-settimeout)
+- [4. `setInterval()` and `clearInterval()`](#4-setinterval-and-clearinterval)
+- [5. Call Stack](#5-call-stack)
+  - [Example](#example)
+- [6. Asynchronous Callbacks and Call Stack](#6-asynchronous-callbacks-and-call-stack)
+- [7. Event Loop](#7-event-loop)
+- [8. Key Takeaways](#8-key-takeaways)
+
+
 ## 1. Synchronous Execution
 
 Synchronous JavaScript executes statements sequentially. Each statement completes before the next begins.
@@ -149,6 +161,17 @@ First
 ---
 
 # Session 02 – Callbacks
+
+**In this session**
+- [1. Callback Definition](#1-callback-definition)
+- [2. Function Reference vs Invocation](#2-function-reference-vs-invocation)
+- [3. Callback with Parameters](#3-callback-with-parameters)
+- [4. Synchronous Callback](#4-synchronous-callback)
+- [5. Asynchronous Callback](#5-asynchronous-callback)
+- [6. Callback Hell](#6-callback-hell)
+- [7. Why Promises Replace Callback Hell](#7-why-promises-replace-callback-hell)
+- [8. Key Takeaways](#8-key-takeaways)
+
 
 ## 1. Callback Definition
 
@@ -303,6 +326,22 @@ getUser()
 ---
 
 # Session 03 – JavaScript Promises
+
+**In this session**
+- [1. What is a Promise?](#1-what-is-a-promise)
+- [2. Promise States](#2-promise-states)
+- [3. Creating a Promise](#3-creating-a-promise)
+- [4. Promise Methods](#4-promise-methods)
+  - [`.then()`](#then)
+  - [`.catch()`](#catch)
+  - [`.finally()`](#finally)
+- [5. Promise Chaining](#5-promise-chaining)
+- [6. Error Propagation](#6-error-propagation)
+- [7. Promise Executor vs `.then()`](#7-promise-executor-vs-then)
+- [8. Practical Exercise – Product Availability](#8-practical-exercise-product-availability)
+- [9. Practical Exercise – Promise Chaining](#9-practical-exercise-promise-chaining)
+- [10. Interview Summary](#10-interview-summary)
+
 
 ## 1. What is a Promise?
 
@@ -481,6 +520,18 @@ A Promise represents the eventual result of an asynchronous operation. It has th
 ---
 
 # Session 04 – Async/Await
+
+**In this session**
+- [1. What is `async`?](#1-what-is-async)
+- [2. What is `await`?](#2-what-is-await)
+- [3. How `await` Works](#3-how-await-works)
+- [4. Async/Await vs Promise Chaining](#4-asyncawait-vs-promise-chaining)
+- [5. Await Does Not Block the Entire Program](#5-await-does-not-block-the-entire-program)
+- [6. Returning Values from Async Functions](#6-returning-values-from-async-functions)
+- [7. Sequential Asynchronous Operations](#7-sequential-asynchronous-operations)
+- [8. Error Handling](#8-error-handling)
+- [9. Interview Summary](#9-interview-summary)
+
 
 ## 1. What is `async`?
 
@@ -668,6 +719,21 @@ The next session covers `try/catch`, which provides a cleaner error-handling sty
 ---
 
 # Session 05 – Error Handling (`try/catch`)
+
+**In this session**
+- [1. What is Error Handling?](#1-what-is-error-handling)
+- [2. `try` and `catch`](#2-try-and-catch)
+  - [Example](#example)
+- [3. `throw` and `Error`](#3-throw-and-error)
+  - [Example – Safe Division](#example-safe-division)
+- [4. Error Handling with Promises and Async/Await](#4-error-handling-with-promises-and-asyncawait)
+  - [Why Do We Need `await`?](#why-do-we-need-await)
+- [5. `finally`](#5-finally)
+- [6. Promise `.catch()` vs `try/catch`](#6-promise-catch-vs-trycatch)
+- [7. Complete Example – Order Processing](#7-complete-example-order-processing)
+- [8. Quick Revision](#8-quick-revision)
+  - [Key Points to Remember](#key-points-to-remember)
+
 
 ## 1. What is Error Handling?
 
@@ -944,6 +1010,25 @@ Order processing finished
 ---
 
 # Session 06 – Fetch API & Working with API Data
+
+**In this session**
+- [1. What is an API?](#1-what-is-an-api)
+  - [How API Communication Works](#how-api-communication-works)
+- [2. What is JSON?](#2-what-is-json)
+- [3. Fetch API](#3-fetch-api)
+  - [Example – Fetch Users](#example-fetch-users)
+  - [Execution Flow](#execution-flow)
+- [4. Understanding the Response Object](#4-understanding-the-response-object)
+  - [Important Properties](#important-properties)
+  - [Example – Checking the Response](#example-checking-the-response)
+- [5. Network Errors vs HTTP Errors](#5-network-errors-vs-http-errors)
+- [6. Error Handling with Fetch](#6-error-handling-with-fetch)
+- [7. Processing API Data](#7-processing-api-data)
+  - [Example – Extract User Names](#example-extract-user-names)
+  - [Example – Filter Users](#example-filter-users)
+  - [Example – Count or Aggregate Data](#example-count-or-aggregate-data)
+- [8. Key Takeaways](#8-key-takeaways)
+
 
 ## 1. What is an API?
 
